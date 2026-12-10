@@ -1,16 +1,16 @@
 {
-  "daily_quests_date_pacific": "2026-12-09",
+  "daily_quests_date_pacific": "2026-12-10",
   "daily_quests_en": [
-    "Call to 5 different players",
-    "Catch the wandering lights around the Bird Nest",
-    "Meditate at the Sanctuary Islands",
-    "Visit the Polluted Geyser"
+    "Find the candles at the end of the rainbow in the Hidden Forest",
+    "Admire the sapling in the Hidden Forest",
+    "Meet up with Hide&#x27;n&#x27;Seek Pioneer in Boneyard",
+    "Make a new acquaintance"
   ],
   "daily_quests_ar": [
-    "Call إلى 5 different players",
-    "التقط wandering lights around Bird Nest",
-    "تأمّل عند جزر الملاذ",
-    "زُر Polluted Geyser"
+    "ابحث عن candles عند end rainbow في الغابة المخفية",
+    "تأمّل sapling في الغابة المخفية",
+    "التقِ بـ Hide&#x27;n&#x27;Seek Pioneer في Boneyard",
+    "تعرّف على لاعب جديد"
   ],
   "quest_source": "https://thatskyapplication.com/daily-guides",
   "quest_api_source": "https://quest.skyapi.shhy.in/?lang=en",
@@ -19,36 +19,36 @@
     {
       "title": "the season",
       "title_ar": "the season",
-      "detail": "باقي 22 أيام",
+      "detail": "باقي 21 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Days of Giving",
       "title_ar": "Days of Giving",
-      "detail": "باقي 8 أيام",
+      "detail": "باقي 7 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Radiance",
       "title_ar": "حدث الإشعاع",
-      "detail": "باقي 8 أيام",
+      "detail": "باقي 7 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Days of Style",
       "title_ar": "Days of Style",
-      "detail": "باقي يوم واحد",
+      "detail": "ينتهي اليوم",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Days of Feast",
       "title_ar": "Days of Feast",
-      "detail": "يبدأ بعد 9 أيام",
+      "detail": "يبدأ بعد 8 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     }
   ],
   "timeline_source": "https://thatskyapplication.com/daily-guides",
-  "timeline_updated_utc": "2026-12-10T02:53:48Z",
+  "timeline_updated_utc": "2026-12-10T17:58:16Z",
   "news": [
     {
       "title": "This Month in Sky: December 2026 Edition",
@@ -124,8 +124,8 @@
     }
   ],
   "news_source": "https://store.steampowered.com/news/app/2325290/",
-  "news_updated_utc": "2026-12-10T02:53:48Z",
-  "last_updated_utc": "2026-12-10T02:53:48Z",
+  "news_updated_utc": "2026-12-10T17:58:16Z",
+  "last_updated_utc": "2026-12-10T17:58:16Z",
   "spirit": {
     "name": "Doublefive Light Catcher",
     "name_ar": "Doublefive Light Catcher",
@@ -134,43 +134,43 @@
     "source_kind": "skygame-data",
     "source_url": "https://unpkg.com/skygame-data@latest/assets/traveling-spirits.json",
     "status_label": "الروح القادمة",
-    "last_updated": "2026-12-10T02:53:48Z",
+    "last_updated": "2026-12-10T17:58:16Z",
     "image_url": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/97/Lightseekers-Spirit-Doublefive-Light-Catcher.png"
   },
   "daily_quests_locations": [
+    "Hidden Forest",
+    "Hidden Forest",
     "",
-    "",
-    "Sanctuary Islands",
     ""
   ],
   "shard": {
-    "date": "2026-12-09T00:00:00-08:00",
-    "is_red": true,
-    "has_shard": false,
-    "realm": "wasteland",
-    "realm_ar": "الأرض القاحلة",
-    "map": "wasteland.crab",
-    "map_ar": "حقل السلطعون",
-    "reward_ac": 2.5,
-    "num_variant": 2,
-    "image_url": null,
+    "date": "2026-12-10T00:00:00-08:00",
+    "is_red": false,
+    "has_shard": true,
+    "realm": "vault",
+    "realm_ar": "قبو المعرفة",
+    "map": "vault.starlight",
+    "map_ar": "صحراء ضوء النجوم",
+    "reward_ac": null,
+    "num_variant": 3,
+    "image_url": "https://sky-shards.pages.dev/infographics/map_varient_clement/vault.starlight.1.webp",
     "occurrences": [
       {
-        "start_utc": "2026-12-09T10:20:00Z",
-        "land_utc": "2026-12-09T10:28:40Z",
-        "end_utc": "2026-12-09T14:20:00Z"
+        "start_utc": "2026-12-10T10:10:00Z",
+        "land_utc": "2026-12-10T10:18:40Z",
+        "end_utc": "2026-12-10T14:10:00Z"
       },
       {
-        "start_utc": "2026-12-09T16:20:00Z",
-        "land_utc": "2026-12-09T16:28:40Z",
-        "end_utc": "2026-12-09T20:20:00Z"
+        "start_utc": "2026-12-10T18:10:00Z",
+        "land_utc": "2026-12-10T18:18:40Z",
+        "end_utc": "2026-12-10T22:10:00Z"
       },
       {
-        "start_utc": "2026-12-09T22:20:00Z",
-        "land_utc": "2026-12-09T22:28:40Z",
-        "end_utc": "2026-12-10T02:20:00Z"
+        "start_utc": "2026-12-11T02:10:00Z",
+        "land_utc": "2026-12-11T02:18:40Z",
+        "end_utc": "2026-12-11T06:10:00Z"
       }
     ],
-    "last_end_utc": "2026-12-10T02:20:00Z"
+    "last_end_utc": "2026-12-11T06:10:00Z"
   }
 }
