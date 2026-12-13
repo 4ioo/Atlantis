@@ -1,16 +1,16 @@
 {
-  "daily_quests_date_pacific": "2026-12-12",
+  "daily_quests_date_pacific": "2026-12-13",
   "daily_quests_en": [
-    "Forge a candle",
-    "Catch the light in the Golden Wasteland",
-    "Relive a spirit&#x27;s memories in the Golden Wasteland",
-    "Meditate in the Broken Temple"
+    "Light 20 candles",
+    "Find the candles at the end of the rainbow in the Vault of Knowledge",
+    "Relive the Greeting Shaman",
+    "Meditate at the Temple of the Vault"
   ],
   "daily_quests_ar": [
-    "Forge candle",
-    "التقط light في الأرض الذهبية القاحلة",
-    "Relive spirit&#x27;s memories في الأرض الذهبية القاحلة",
-    "Meditate في Broken Temple"
+    "أضئ 20 شمعة",
+    "اعثر على الشموع عند نهاية قوس قزح في قبو المعرفة",
+    "Relive Greeting Shaman",
+    "تأمّل عند معبد قبو المعرفة"
   ],
   "quest_source": "https://thatskyapplication.com/daily-guides",
   "quest_api_source": "https://quest.skyapi.shhy.in/?lang=en",
@@ -19,30 +19,30 @@
     {
       "title": "the season",
       "title_ar": "the season",
-      "detail": "باقي 19 أيام",
+      "detail": "باقي 18 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Days of Giving",
       "title_ar": "Days of Giving",
-      "detail": "باقي 5 أيام",
+      "detail": "باقي 4 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Radiance",
       "title_ar": "حدث الإشعاع",
-      "detail": "باقي 5 أيام",
+      "detail": "باقي 4 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     },
     {
       "title": "Days of Feast",
       "title_ar": "Days of Feast",
-      "detail": "يبدأ بعد 6 أيام",
+      "detail": "يبدأ بعد 5 أيام",
       "source_url": "https://thatskyapplication.com/daily-guides"
     }
   ],
   "timeline_source": "https://thatskyapplication.com/daily-guides",
-  "timeline_updated_utc": "2026-12-13T07:02:22Z",
+  "timeline_updated_utc": "2026-12-13T22:46:23Z",
   "news": [
     {
       "title": "This Month in Sky: December 2026 Edition",
@@ -118,8 +118,8 @@
     }
   ],
   "news_source": "https://store.steampowered.com/news/app/2325290/",
-  "news_updated_utc": "2026-12-13T07:02:22Z",
-  "last_updated_utc": "2026-12-13T07:02:22Z",
+  "news_updated_utc": "2026-12-13T22:46:23Z",
+  "last_updated_utc": "2026-12-13T22:46:23Z",
   "spirit": {
     "name": "Doublefive Light Catcher",
     "name_ar": "Doublefive Light Catcher",
@@ -128,43 +128,43 @@
     "source_kind": "skygame-data",
     "source_url": "https://unpkg.com/skygame-data@latest/assets/traveling-spirits.json",
     "status_label": "الروح القادمة",
-    "last_updated": "2026-12-13T07:02:22Z",
+    "last_updated": "2026-12-13T22:46:23Z",
     "image_url": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/97/Lightseekers-Spirit-Doublefive-Light-Catcher.png"
   },
   "daily_quests_locations": [
     "",
-    "Golden Wasteland",
-    "Golden Wasteland",
-    "Broken Temple"
+    "Vault of Knowledge",
+    "",
+    "Temple of the Vault"
   ],
   "shard": {
-    "date": "2026-12-12T00:00:00-08:00",
-    "is_red": false,
-    "has_shard": false,
-    "realm": "forest",
-    "realm_ar": "الغابة",
-    "map": "forest.brook",
-    "map_ar": "جدول الغابة",
-    "reward_ac": null,
+    "date": "2026-12-13T00:00:00-08:00",
+    "is_red": true,
+    "has_shard": true,
+    "realm": "valley",
+    "realm_ar": "الوادي",
+    "map": "valley.dreams",
+    "map_ar": "قرية الأحلام",
+    "reward_ac": 2.5,
     "num_variant": 2,
-    "image_url": null,
+    "image_url": "https://sky-shards.pages.dev/infographics/map_varient_clement/valley.dreams.1.webp",
     "occurrences": [
       {
-        "start_utc": "2026-12-12T09:50:00Z",
-        "land_utc": "2026-12-12T09:58:40Z",
-        "end_utc": "2026-12-12T13:50:00Z"
+        "start_utc": "2026-12-13T15:40:00Z",
+        "land_utc": "2026-12-13T15:48:40Z",
+        "end_utc": "2026-12-13T19:40:00Z"
       },
       {
-        "start_utc": "2026-12-12T17:50:00Z",
-        "land_utc": "2026-12-12T17:58:40Z",
-        "end_utc": "2026-12-12T21:50:00Z"
+        "start_utc": "2026-12-13T21:40:00Z",
+        "land_utc": "2026-12-13T21:48:40Z",
+        "end_utc": "2026-12-14T01:40:00Z"
       },
       {
-        "start_utc": "2026-12-13T01:50:00Z",
-        "land_utc": "2026-12-13T01:58:40Z",
-        "end_utc": "2026-12-13T05:50:00Z"
+        "start_utc": "2026-12-14T03:40:00Z",
+        "land_utc": "2026-12-14T03:48:40Z",
+        "end_utc": "2026-12-14T07:40:00Z"
       }
     ],
-    "last_end_utc": "2026-12-13T05:50:00Z"
+    "last_end_utc": "2026-12-14T07:40:00Z"
   }
 }
