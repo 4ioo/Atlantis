@@ -1,16 +1,16 @@
 {
-  "daily_quests_date_pacific": "2026-12-16",
+  "daily_quests_date_pacific": "2026-12-17",
   "daily_quests_en": [
-    "Admire the sapling in the Valley of Triumph",
-    "Use expressions with players",
-    "Relive the Peeking Postman",
-    "Visit the hot spring in the Village of Dreams"
+    "Collect 30 pieces of light",
+    "Call to 5 different players",
+    "Catch the wandering lights in the Graveyard",
+    "Visit the bonfire at the Wasteland&#x27;s Graveyard"
   ],
   "daily_quests_ar": [
-    "تأمّل sapling في وادي الانتصار",
-    "استخدم التعابير مع اللاعبين",
-    "Relive Peeking Postman",
-    "زُر hot spring في قرية الأحلام"
+    "اجمع 30 قطعة من الضوء",
+    "Call إلى 5 different players",
+    "التقط wandering lights في Graveyard",
+    "زُر bonfire عند Wasteland&#x27;s Graveyard"
   ],
   "quest_source": "https://thatskyapplication.com/daily-guides",
   "quest_api_source": "https://quest.skyapi.shhy.in/?lang=en",
@@ -54,7 +54,7 @@
     }
   ],
   "timeline_source": "https://thatskyapplication.com/daily-guides",
-  "timeline_updated_utc": "2026-12-17T08:57:21Z",
+  "timeline_updated_utc": "2026-12-17T15:45:11Z",
   "news": [
     {
       "title": "Dev Texts: Letter from the Dear Van Gogh Team",
@@ -130,8 +130,8 @@
     }
   ],
   "news_source": "https://store.steampowered.com/news/app/2325290/",
-  "news_updated_utc": "2026-12-17T08:57:21Z",
-  "last_updated_utc": "2026-12-17T08:57:21Z",
+  "news_updated_utc": "2026-12-17T15:45:11Z",
+  "last_updated_utc": "2026-12-17T15:45:11Z",
   "spirit": {
     "name": "Doublefive Light Catcher",
     "name_ar": "Doublefive Light Catcher",
@@ -144,10 +144,10 @@
     "image_url": "https://static.wikia.nocookie.net/sky-children-of-the-light/images/9/97/Lightseekers-Spirit-Doublefive-Light-Catcher.png"
   },
   "daily_quests_locations": [
-    "Valley of Triumph",
     "",
     "",
-    "Village of Dreams"
+    "",
+    ""
   ],
   "shard": {
     "date": "2026-12-17T00:00:00-08:00",
